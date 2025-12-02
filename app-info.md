@@ -1,3 +1,3 @@
 Nazwa projektu: my_flutter_app
-Technologia: React Native
+Technologia: Flutter (main version)
 Numer indeksu: 123456
